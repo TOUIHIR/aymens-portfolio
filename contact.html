@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Aymen Touihir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="contact.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="logoA.png" alt="Logo Aymen Touihir" />
+    </a>
+    <button class="mobile-menu-btn" id="mobileMenuBtn">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-nav" id="siteNav">
+      <ul class="nav-list">
+        <li><a href="index.html">Retour</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary" href="index.html">Accueil</a>
+  </header>
+
+  <main class="contact-page">
+    <section class="contact-intro">
+      <p class="section-label">-- Contact</p>
+      <h1>Entrons en contact</h1>
+      <p>Je réponds rapidement aux messages sérieux et je suis disponible pour discuter de votre projet, de votre idée ou de votre prochaine collaboration.</p>
+      <div class="contact-cards">
+        <div class="contact-card">
+          <h3>Email</h3>
+          <a href="mailto:aymentouihir@gmail.com">aymentouihir@gmail.com</a>
+        </div>
+        <div class="contact-card">
+          <h3>Téléphone</h3>
+          <p>+212 687 747 060</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-form">
+      <form action="mailto:aymentouihir@gmail.com" method="get" enctype="text/plain">
+        <label>
+          Nom complet
+          <input type="text" name="Nom" required placeholder="Votre nom" />
+        </label>
+        <label>
+          Email
+          <input type="email" name="Email" required placeholder="Votre adresse email" />
+        </label>
+        <label>
+          Message
+          <textarea name="Message" rows="7" required placeholder="Votre message"></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Aymen Touihir — Contact.</p>
+  </footer>
+
+  <script src="Script.js"></script>
+</body>
+
+</html>
